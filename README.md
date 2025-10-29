@@ -8,7 +8,6 @@ Create a College Management Database and analyze student performance, course enr
 
 ER DIAGRAM : 
 
-
 <img width="1771" height="901" alt="image" src="https://github.com/user-attachments/assets/f1453105-9f9d-449b-82d7-834ea040262d" />
 
 
