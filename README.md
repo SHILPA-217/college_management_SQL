@@ -8,7 +8,8 @@ Create a College Management Database and analyze student performance, course enr
 
 ER DIAGRAM : 
 
-https://drive.google.com/file/d/1RkOyvtpR5J8F9dwy7ijsGaUQRjNUXtFv/view?usp=sharing
+
+<img width="1771" height="901" alt="image" src="https://github.com/user-attachments/assets/f1453105-9f9d-449b-82d7-834ea040262d" />
 
 
 APPROACH IN ANALYSING THE PROJECT :
